@@ -1,0 +1,14 @@
+{
+  "name": "taskflow-lite",
+  "version": "1.0.0",
+  "description": "TaskFlow Lite CRUD App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Preetham",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
